@@ -1,7 +1,11 @@
 
 
 
-## 使い方のイメージ（予定）
+## javascript/bookmarkletのイメージ
+1. jQueryのコーディング練習
+2. 作業で楽をするため
+
+### getElementPropertyの（予定）
 * 自分のChromeのブックマークレットから利用する
 * 利用する際に、promptなどでささっと対話できるようにする
 * →どの属性を取得したいか
